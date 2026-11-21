@@ -1,7 +1,7 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { Router, provideRouter } from '@angular/router';
-import { Inbox } from 'lucide';
+import Inbox from 'lucide/dist/esm/icons/inbox.mjs';
 import { AthNavItemComponent } from './nav-item.component';
 import { backdrop, contrast, inTheme, parseColour } from '../../testing/colour';
 

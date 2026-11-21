@@ -1,6 +1,9 @@
 import type { Meta, StoryObj } from '@storybook/angular';
 import { moduleMetadata } from '@storybook/angular';
-import { Archive, Copy, Pencil, Trash2 } from 'lucide';
+import Archive from 'lucide/dist/esm/icons/archive.mjs';
+import Copy from 'lucide/dist/esm/icons/copy.mjs';
+import Pencil from 'lucide/dist/esm/icons/pencil.mjs';
+import Trash2 from 'lucide/dist/esm/icons/trash.mjs';
 import { RTL_TEXT } from '../../stories/story-data';
 import { AthButtonComponent } from '../button/button.component';
 import { AthMenuComponent } from './menu.component';

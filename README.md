@@ -93,18 +93,18 @@ Style Dictionary 5 brings 13 runtime dependencies: prettier, colorjs.io, tinycol
 
 The generator is about 450 lines of plain Node with no dependencies and is covered by `scripts/tokens/tokens.test.mjs`. The sources follow DTCG, so switching to Style Dictionary later only means writing a format; the JSON doesn't change.
 
-## Icons: `ath-icon` and `@athenos/webcomponents/icons` (W4-A)
+## Icons: `ath-icon` and the icon files of `lucide` (W4-A, P3.9)
 
 ```ts
 import { AthIconComponent } from '@athenos/webcomponents';
-import { Users } from '@athenos/webcomponents/icons';
+import Users from 'lucide/dist/esm/icons/users.mjs';
 ```
 
 ```html
 <ath-icon [img]="Users" [size]="16" />
 ```
 
-- `@athenos/webcomponents/icons` re-exports every icon of the framework-free `lucide` package as plain data (`AthIconData`), under the names `lucide-angular` used. It has no code of its own, so a bundle gets exactly the icons it imports, in the chunk that imports them.
+- An icon is plain data from the framework-free `lucide` package, imported by its file (`lucide/dist/esm/icons/<name>.mjs`, typed by `src/lucide-icons.d.ts`; an app declares the same module). Not through the barrel (`lucide`, or `@athenos/webcomponents/icons`, which re-exports it for older callers): a bundler keeps the barrel as one module, so every icon the app imports anywhere lands in one chunk that every route loads. A lint rule keeps value imports of `lucide` out; types (`IconNode`) may come from it.
 - `ath-icon` replaces `lucide-angular`'s `<lucide-icon>` (deprecated, Angular up to 21 only) with the same shape and inputs: an inline host with the `<svg>` inside; `img`, `size`, `strokeWidth`, `color`, `absoluteStrokeWidth`; a static `class` lands on the host and the svg. Host styles, toggled host classes, `role`, `aria-label` and `title` work as before.
 - The svg is drawn by `LucideDynamicIcon` from `@lucide/angular` and is always `aria-hidden`; name the host when the icon carries meaning. Not used: the per-icon components of `@lucide/angular`, each with its own copy of the template (2–3 kB per icon in a bundle).
 - An icon of your own is `{ name, node }`; the svg gets the class `lucide-<name>`. `LucideDynamicIcon` passes only a fixed set of attributes to the paths (no `fill-rule`); set such a property in CSS on `svg.lucide-<name>`.

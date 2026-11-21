@@ -7,7 +7,8 @@ import {
   input,
 } from '@angular/core';
 import { AthIconComponent } from '../icon/icon.component';
-import { AlertTriangle, Zap } from 'lucide';
+import AlertTriangle from 'lucide/dist/esm/icons/triangle-alert.mjs';
+import Zap from 'lucide/dist/esm/icons/zap.mjs';
 import { formatAthLabel, injectAthLabels } from '../../i18n/labels';
 import { ATH_DATE_CONTEXT, type AthDateContext, type DueSource, describeDue } from './due-date';
 import { AthToday } from './today';

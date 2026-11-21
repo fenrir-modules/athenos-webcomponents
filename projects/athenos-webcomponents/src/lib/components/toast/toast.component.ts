@@ -14,7 +14,9 @@ import {
 
 import { AthIconComponent, type AthIconData } from '../icon/icon.component';
 import { AthToastTimerDirective } from './toast-timer.directive';
-import { Check, ChevronUp, X } from 'lucide';
+import Check from 'lucide/dist/esm/icons/check.mjs';
+import ChevronUp from 'lucide/dist/esm/icons/chevron-up.mjs';
+import X from 'lucide/dist/esm/icons/x.mjs';
 import { AthToastService, type ToastMessage, type ToastVariant } from '@athenos/webcomponents/core';
 import { formatAthLabel, injectAthLabels } from '../../i18n/labels';
 

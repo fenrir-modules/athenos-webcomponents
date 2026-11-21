@@ -9,7 +9,7 @@ import {
   model,
 } from '@angular/core';
 import { AthIconComponent } from '../icon/icon.component';
-import { Check } from 'lucide';
+import Check from 'lucide/dist/esm/icons/check.mjs';
 import { injectAthLabels } from '../../i18n/labels';
 import { ATH_DECO_COLORS, type AthDecoColor, athDecoColorLabel } from './deco-color';
 

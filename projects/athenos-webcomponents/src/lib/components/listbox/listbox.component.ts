@@ -15,7 +15,9 @@ import {
 } from '@angular/core';
 import { NgTemplateOutlet } from '@angular/common';
 import { AthIconComponent } from '../icon/icon.component';
-import { Check, Plus, Search } from 'lucide';
+import Check from 'lucide/dist/esm/icons/check.mjs';
+import Plus from 'lucide/dist/esm/icons/plus.mjs';
+import Search from 'lucide/dist/esm/icons/search.mjs';
 import { formatAthLabel, injectAthLabels } from '../../i18n/label-utils';
 import type { AthIconData } from '../floating/icon';
 import { Typeahead, edgeIndex, isTypeaheadKey, stepIndex } from '../floating/list-keys';

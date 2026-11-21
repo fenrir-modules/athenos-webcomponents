@@ -16,7 +16,7 @@ import {
 } from '@angular/core';
 import { NgTemplateOutlet } from '@angular/common';
 import { AthIconComponent } from '../icon/icon.component';
-import { X } from 'lucide';
+import X from 'lucide/dist/esm/icons/x.mjs';
 import { injectAthLabels } from '../../i18n/label-utils';
 import { AthOverlayStack, type AthOverlayEntry } from '../floating/overlay-stack';
 import { focusSafely, tabbables, trapTab } from '../floating/focus';

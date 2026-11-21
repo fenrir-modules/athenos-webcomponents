@@ -9,7 +9,7 @@ import {
 } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
 import { AthIconComponent } from '../icon/icon.component';
-import { ChevronRight } from 'lucide';
+import ChevronRight from 'lucide/dist/esm/icons/chevron-right.mjs';
 import { injectAthLabels } from '../../i18n/labels';
 import { AthDropdownComponent, type DropdownItem } from '../dropdown/dropdown.component';
 

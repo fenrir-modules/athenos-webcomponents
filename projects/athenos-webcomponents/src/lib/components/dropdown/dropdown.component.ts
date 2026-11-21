@@ -24,7 +24,7 @@ import { AthPopoverContentDirective } from '../popover/popover.component';
 export interface DropdownAction {
   id: string;
   label: string;
-  /** A Lucide icon (`import { Pencil } from '@athenos/webcomponents/icons'`). */
+  /** A Lucide icon (`import Pencil from 'lucide/dist/esm/icons/pencil.mjs'`). */
   icon?: AthIconData;
   variant?: 'default' | 'danger';
   disabled?: boolean;

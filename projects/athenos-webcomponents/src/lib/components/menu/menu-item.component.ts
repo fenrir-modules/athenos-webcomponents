@@ -9,7 +9,7 @@ import {
   output,
 } from '@angular/core';
 import { AthIconComponent } from '../icon/icon.component';
-import { Check } from 'lucide';
+import Check from 'lucide/dist/esm/icons/check.mjs';
 import type { AthIconData } from '../floating/icon';
 import { focusSafely } from '../floating/focus';
 import { ATH_MENU_PARENT } from './menu-parent';

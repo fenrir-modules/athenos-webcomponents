@@ -9,8 +9,8 @@ import { LucideDynamicIcon, type LucideIconData } from '@lucide/angular';
 import type { IconNode } from 'lucide';
 
 /**
- * A Lucide icon: the plain data from `@athenos/webcomponents/icons`
- * (`import { Users } from '@athenos/webcomponents/icons'`), or a named icon
+ * A Lucide icon: the plain data of one icon file
+ * (`import Users from 'lucide/dist/esm/icons/users.mjs'`), or a named icon
  * object of your own (`{ name, node }`, the `name` becomes the svg's
  * `lucide-<name>` class).
  */

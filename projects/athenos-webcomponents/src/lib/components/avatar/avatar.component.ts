@@ -1,6 +1,6 @@
 import { ChangeDetectionStrategy, Component, computed, input, signal } from '@angular/core';
 import { AthIconComponent } from '../icon/icon.component';
-import { User } from 'lucide';
+import User from 'lucide/dist/esm/icons/user.mjs';
 import { injectAthLabels } from '../../i18n/labels';
 import { isAthDecoColor } from '../color-swatch/deco-color';
 import { avatarInitials, avatarToneFor } from './avatar-tone';

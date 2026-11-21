@@ -7,7 +7,11 @@ import {
   type Signal,
 } from '@angular/core';
 import { AthIconComponent } from '../icon/icon.component';
-import { AlertOctagon, AlertTriangle, CheckCircle2, Info, X } from 'lucide';
+import AlertOctagon from 'lucide/dist/esm/icons/octagon-alert.mjs';
+import AlertTriangle from 'lucide/dist/esm/icons/triangle-alert.mjs';
+import CheckCircle2 from 'lucide/dist/esm/icons/circle-check.mjs';
+import Info from 'lucide/dist/esm/icons/info.mjs';
+import X from 'lucide/dist/esm/icons/x.mjs';
 import { injectAthLabels } from '../../i18n/labels';
 import { AthButtonComponent, type AthAction } from '../button';
 

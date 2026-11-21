@@ -9,7 +9,9 @@ import {
   model,
 } from '@angular/core';
 import { AthIconComponent } from '../icon/icon.component';
-import { Check, Slash, X } from 'lucide';
+import Check from 'lucide/dist/esm/icons/check.mjs';
+import Slash from 'lucide/dist/esm/icons/slash.mjs';
+import X from 'lucide/dist/esm/icons/x.mjs';
 import { injectAthLabels } from '../../i18n/labels';
 import type { AthIconData } from '../floating/icon';
 

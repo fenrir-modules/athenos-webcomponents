@@ -11,7 +11,7 @@ import {
 
 import { ControlValueAccessor, NG_VALUE_ACCESSOR, FormsModule } from '@angular/forms';
 import { AthIconComponent } from '../icon/icon.component';
-import { AlertCircle } from 'lucide';
+import AlertCircle from 'lucide/dist/esm/icons/circle-alert.mjs';
 
 /** Which way the user may resize the field. */
 export type TextareaResize = 'none' | 'vertical' | 'both';

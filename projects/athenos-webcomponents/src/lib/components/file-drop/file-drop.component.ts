@@ -11,7 +11,7 @@ import {
 } from '@angular/core';
 
 import { AthIconComponent } from '../icon/icon.component';
-import { Upload } from 'lucide';
+import Upload from 'lucide/dist/esm/icons/upload.mjs';
 import { injectAthLabels } from '../../i18n/labels';
 
 /**

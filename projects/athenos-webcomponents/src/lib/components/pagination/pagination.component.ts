@@ -9,7 +9,11 @@ import {
 } from '@angular/core';
 
 import { AthIconComponent } from '../icon/icon.component';
-import { ChevronLeft, ChevronRight, ChevronsLeft, ChevronsRight, MoreHorizontal } from 'lucide';
+import ChevronLeft from 'lucide/dist/esm/icons/chevron-left.mjs';
+import ChevronRight from 'lucide/dist/esm/icons/chevron-right.mjs';
+import ChevronsLeft from 'lucide/dist/esm/icons/chevrons-left.mjs';
+import ChevronsRight from 'lucide/dist/esm/icons/chevrons-right.mjs';
+import MoreHorizontal from 'lucide/dist/esm/icons/ellipsis.mjs';
 import { formatAthLabel, injectAthLabels } from '../../i18n/labels';
 
 export type PaginationMode = 'numbered' | 'cursor';

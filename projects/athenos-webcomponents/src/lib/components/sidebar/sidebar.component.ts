@@ -1,7 +1,8 @@
 import { ChangeDetectionStrategy, Component, computed, model } from '@angular/core';
 
 import { AthIconComponent } from '../icon/icon.component';
-import { PanelLeftClose, PanelLeft } from 'lucide';
+import PanelLeftClose from 'lucide/dist/esm/icons/panel-left-close.mjs';
+import PanelLeft from 'lucide/dist/esm/icons/panel-left.mjs';
 import { injectAthLabels } from '../../i18n/labels';
 
 /**

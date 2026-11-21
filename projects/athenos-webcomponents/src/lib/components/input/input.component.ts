@@ -11,7 +11,9 @@ import { injectAthLabels } from '../../i18n/labels';
 
 import { ControlValueAccessor, NG_VALUE_ACCESSOR, FormsModule } from '@angular/forms';
 import { AthIconComponent } from '../icon/icon.component';
-import { Eye, EyeOff, AlertCircle } from 'lucide';
+import Eye from 'lucide/dist/esm/icons/eye.mjs';
+import EyeOff from 'lucide/dist/esm/icons/eye-off.mjs';
+import AlertCircle from 'lucide/dist/esm/icons/circle-alert.mjs';
 
 /**
  * Input type variants

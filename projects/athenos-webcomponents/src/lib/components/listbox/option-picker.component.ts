@@ -12,7 +12,8 @@ import {
   viewChild,
 } from '@angular/core';
 import { AthIconComponent } from '../icon/icon.component';
-import { ChevronDown, X } from 'lucide';
+import ChevronDown from 'lucide/dist/esm/icons/chevron-down.mjs';
+import X from 'lucide/dist/esm/icons/x.mjs';
 import { formatAthLabel, injectAthLabels } from '../../i18n/label-utils';
 import type { FloatingAlign } from '../floating/floating';
 import { resolveAnchor, type FloatingAnchor } from '../floating/floating.directive';

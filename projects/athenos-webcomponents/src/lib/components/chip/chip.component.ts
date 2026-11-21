@@ -1,10 +1,11 @@
 import { ChangeDetectionStrategy, Component, computed, input, output } from '@angular/core';
 import { AthIconComponent, type AthIconData } from '../icon/icon.component';
-import { X, Zap } from 'lucide';
+import X from 'lucide/dist/esm/icons/x.mjs';
+import Zap from 'lucide/dist/esm/icons/zap.mjs';
 import { formatAthLabel, injectAthLabels } from '../../i18n/labels';
 import { AthTooltipDirective } from '../tooltip';
 
-/** A lucide icon (`import { Bug } from '@athenos/webcomponents/icons'`). */
+/** A lucide icon (`import Bug from 'lucide/dist/esm/icons/bug.mjs'`). */
 export type AthChipIcon = AthIconData;
 
 /** Semantic tone of a `tag` or `status` chip. */

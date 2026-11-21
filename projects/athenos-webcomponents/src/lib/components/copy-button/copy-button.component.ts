@@ -8,7 +8,8 @@ import {
 } from '@angular/core';
 
 import { AthIconComponent } from '../icon/icon.component';
-import { Copy, Check } from 'lucide';
+import Copy from 'lucide/dist/esm/icons/copy.mjs';
+import Check from 'lucide/dist/esm/icons/check.mjs';
 import { injectAthLabels } from '../../i18n/labels';
 import { copyText } from './clipboard';
 

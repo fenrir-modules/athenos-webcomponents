@@ -7,7 +7,7 @@ import {
   type Signal,
 } from '@angular/core';
 import { AthIconComponent } from '../icon/icon.component';
-import { Lock } from 'lucide';
+import Lock from 'lucide/dist/esm/icons/lock.mjs';
 import { injectAthLabels } from '../../i18n/labels';
 import { isAthDecoColor, type AthDecoColor } from '../color-swatch/deco-color';
 

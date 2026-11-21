@@ -1,6 +1,7 @@
 import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { ChevronDown, Users } from 'lucide';
+import ChevronDown from 'lucide/dist/esm/icons/chevron-down.mjs';
+import Users from 'lucide/dist/esm/icons/users.mjs';
 import { AthIconComponent, type AthIconData } from './icon.component';
 
 const OWN: AthIconData = {

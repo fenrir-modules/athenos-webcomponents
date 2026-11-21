@@ -11,7 +11,8 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 
 import { FormsModule } from '@angular/forms';
 import { AthIconComponent } from '../icon/icon.component';
-import { Search, X } from 'lucide';
+import Search from 'lucide/dist/esm/icons/search.mjs';
+import X from 'lucide/dist/esm/icons/x.mjs';
 import { Subject, debounce, distinctUntilChanged, timer } from 'rxjs';
 import { injectAthLabels } from '../../i18n/labels';
 

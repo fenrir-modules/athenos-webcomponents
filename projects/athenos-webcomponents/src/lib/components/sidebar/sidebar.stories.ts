@@ -1,6 +1,9 @@
 import type { Meta, StoryObj } from '@storybook/angular';
 import { moduleMetadata } from '@storybook/angular';
-import { Calendar, Home, Inbox, Settings } from 'lucide';
+import Calendar from 'lucide/dist/esm/icons/calendar.mjs';
+import Home from 'lucide/dist/esm/icons/house.mjs';
+import Inbox from 'lucide/dist/esm/icons/inbox.mjs';
+import Settings from 'lucide/dist/esm/icons/settings.mjs';
 import { AthNavItemComponent } from '../nav-item/nav-item.component';
 import { AthSidebarComponent } from './sidebar.component';
 

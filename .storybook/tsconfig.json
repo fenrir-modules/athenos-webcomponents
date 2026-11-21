@@ -7,5 +7,9 @@
     "resolveJsonModule": true
   },
   "exclude": ["../projects/**/*.spec.ts"],
-  "include": ["../projects/athenos-webcomponents/src/**/*.stories.ts", "./preview.ts"]
+  "include": [
+    "../projects/athenos-webcomponents/src/**/*.stories.ts",
+    "../projects/athenos-webcomponents/src/lucide-icons.d.ts",
+    "./preview.ts"
+  ]
 }

@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/angular';
-import { Inbox, MoreHorizontal } from 'lucide';
+import Inbox from 'lucide/dist/esm/icons/inbox.mjs';
+import MoreHorizontal from 'lucide/dist/esm/icons/ellipsis.mjs';
 import { LONG_TEXT } from '../../stories/story-data';
 import { AthNavItemComponent } from './nav-item.component';
 

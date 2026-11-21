@@ -1,6 +1,6 @@
 import { ApplicationRef, ChangeDetectionStrategy, Component, Directive } from '@angular/core';
 import { ComponentFixture, ComponentFixtureAutoDetect, TestBed } from '@angular/core/testing';
-import { Pencil } from 'lucide';
+import Pencil from 'lucide/dist/esm/icons/pencil.mjs';
 import { page } from 'vitest/browser';
 import { AthButtonComponent } from '../button/button.component';
 import { AthPopoverContentDirective } from '../popover/popover.component';

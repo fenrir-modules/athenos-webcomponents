@@ -1,5 +1,8 @@
 import type { Meta, StoryObj } from '@storybook/angular';
-import { Inbox, ListTodo, MessageSquare, Plus } from 'lucide';
+import Inbox from 'lucide/dist/esm/icons/inbox.mjs';
+import ListTodo from 'lucide/dist/esm/icons/list-todo.mjs';
+import MessageSquare from 'lucide/dist/esm/icons/message-square.mjs';
+import Plus from 'lucide/dist/esm/icons/plus.mjs';
 import { LONG_TEXT } from '../../stories/story-data';
 import { AthEmptyStateComponent } from './empty-state.component';
 

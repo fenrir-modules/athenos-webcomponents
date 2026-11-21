@@ -1,6 +1,6 @@
 import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { Inbox } from 'lucide';
+import Inbox from 'lucide/dist/esm/icons/inbox.mjs';
 import { AthEmptyStateComponent, type EmptyStateSize } from './empty-state.component';
 
 @Component({

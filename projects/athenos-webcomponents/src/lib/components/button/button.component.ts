@@ -10,7 +10,7 @@ import {
   signal,
 } from '@angular/core';
 import { AthIconComponent } from '../icon/icon.component';
-import { Loader2 } from 'lucide';
+import Loader2 from 'lucide/dist/esm/icons/loader-circle.mjs';
 import { type AthAction, runAthAction } from './button.action';
 
 /**

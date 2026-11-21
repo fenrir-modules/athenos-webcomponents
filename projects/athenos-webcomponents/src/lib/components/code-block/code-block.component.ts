@@ -11,7 +11,8 @@ import {
 } from '@angular/core';
 
 import { AthIconComponent } from '../icon/icon.component';
-import { Check, Copy } from 'lucide';
+import Check from 'lucide/dist/esm/icons/check.mjs';
+import Copy from 'lucide/dist/esm/icons/copy.mjs';
 import { injectAthLabels } from '../../i18n/labels';
 import { copyText } from '../copy-button/clipboard';
 

@@ -1,7 +1,8 @@
 import { ChangeDetectionStrategy, Component, booleanAttribute, input, output } from '@angular/core';
 
 import { AthIconComponent } from '../icon/icon.component';
-import { ChevronDown, X } from 'lucide';
+import ChevronDown from 'lucide/dist/esm/icons/chevron-down.mjs';
+import X from 'lucide/dist/esm/icons/x.mjs';
 import { formatAthLabel, injectAthLabels } from '../../i18n/labels';
 
 /**

@@ -1,5 +1,9 @@
 import type { Meta, StoryObj } from '@storybook/angular';
-import { FolderPlus, Hand, Pencil, Plus, Ticket } from 'lucide';
+import FolderPlus from 'lucide/dist/esm/icons/folder-plus.mjs';
+import Hand from 'lucide/dist/esm/icons/hand.mjs';
+import Pencil from 'lucide/dist/esm/icons/pencil.mjs';
+import Plus from 'lucide/dist/esm/icons/plus.mjs';
+import Ticket from 'lucide/dist/esm/icons/ticket.mjs';
 import { LONG_TEXT } from '../../stories/story-data';
 import { AthToggleComponent } from '../toggle';
 import { AthTriStateComponent } from '../tri-state';

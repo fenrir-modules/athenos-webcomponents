@@ -10,7 +10,8 @@ import {
 
 import { ControlValueAccessor, NG_VALUE_ACCESSOR, FormsModule } from '@angular/forms';
 import { AthIconComponent } from '../icon/icon.component';
-import { ChevronDown, AlertCircle } from 'lucide';
+import ChevronDown from 'lucide/dist/esm/icons/chevron-down.mjs';
+import AlertCircle from 'lucide/dist/esm/icons/circle-alert.mjs';
 import { injectAthLabels } from '../../i18n/labels';
 
 /**

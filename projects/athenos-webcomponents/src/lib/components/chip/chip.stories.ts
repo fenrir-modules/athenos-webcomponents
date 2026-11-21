@@ -1,5 +1,8 @@
 import type { Meta, StoryObj } from '@storybook/angular';
-import { Bookmark, Bug, CircleDot, Sparkles } from 'lucide';
+import Bookmark from 'lucide/dist/esm/icons/bookmark.mjs';
+import Bug from 'lucide/dist/esm/icons/bug.mjs';
+import CircleDot from 'lucide/dist/esm/icons/circle-dot.mjs';
+import Sparkles from 'lucide/dist/esm/icons/sparkles.mjs';
 import { LONG_TEXT, RTL_TEXT } from '../../stories/story-data';
 import { AthChipComponent } from './chip.component';
 

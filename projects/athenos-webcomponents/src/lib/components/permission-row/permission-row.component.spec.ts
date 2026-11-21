@@ -1,6 +1,6 @@
 import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { FolderPlus } from 'lucide';
+import FolderPlus from 'lucide/dist/esm/icons/folder-plus.mjs';
 import { AthToggleComponent } from '../toggle';
 import { AthPermissionRowComponent } from './permission-row.component';
 

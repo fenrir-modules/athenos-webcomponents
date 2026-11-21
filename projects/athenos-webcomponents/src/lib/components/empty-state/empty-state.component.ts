@@ -5,7 +5,7 @@ import { AthIconComponent, type AthIconData } from '../icon/icon.component';
 import { AthButtonComponent } from '../button/button.component';
 
 /**
- * A Lucide icon (`import { Inbox } from '@athenos/webcomponents/icons'`).
+ * A Lucide icon (`import Inbox from 'lucide/dist/esm/icons/inbox.mjs'`).
  * `LucideIconDataLike` stays as the older name of the same type.
  */
 export type LucideIconDataLike = AthIconData;
