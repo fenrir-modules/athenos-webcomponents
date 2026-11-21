@@ -128,8 +128,8 @@ export declare class AthSidebarComponent {
   }, never, ["[slot=header]", "*", "[slot=footer]"], true, never>;
 }
 /**
- * A Lucide icon: the plain data from `@athenos/webcomponents/icons`
- * (`import { Users } from '@athenos/webcomponents/icons'`), or a named icon
+ * A Lucide icon: the plain data of one icon file
+ * (`import Users from 'lucide/dist/esm/icons/users.mjs'`), or a named icon
  * object of your own (`{ name, node }`, the `name` becomes the svg's
  * `lucide-<name>` class).
  */
@@ -900,7 +900,7 @@ export declare class AthMenuComponent implements AthMenuParent {
 export interface DropdownAction {
   id: string;
   label: string;
-  /** A Lucide icon (`import { Pencil } from '@athenos/webcomponents/icons'`). */
+  /** A Lucide icon (`import Pencil from 'lucide/dist/esm/icons/pencil.mjs'`). */
   icon?: AthIconData;
   variant?: 'default' | 'danger';
   disabled?: boolean;
@@ -1435,7 +1435,7 @@ export declare class AthBadgeComponent {
     };
   }, {}, never, ["*"], true, never>;
 }
-/** A lucide icon (`import { Bug } from '@athenos/webcomponents/icons'`). */
+/** A lucide icon (`import Bug from 'lucide/dist/esm/icons/bug.mjs'`). */
 export type AthChipIcon = AthIconData;
 /** Semantic tone of a `tag` or `status` chip. */
 export type ChipVariant = 'default' | 'primary' | 'success' | 'warning' | 'error' | 'info';
@@ -1744,7 +1744,7 @@ export declare class AthAvatarStackComponent {
   }, {}, never, never, true, never>;
 }
 /**
- * A Lucide icon (`import { Inbox } from '@athenos/webcomponents/icons'`).
+ * A Lucide icon (`import Inbox from 'lucide/dist/esm/icons/inbox.mjs'`).
  * `LucideIconDataLike` stays as the older name of the same type.
  */
 export type LucideIconDataLike = AthIconData;
