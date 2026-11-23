@@ -2,6 +2,7 @@ import { Component, signal, ChangeDetectionStrategy } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { page } from 'vitest/browser';
 
+import { opacityAt } from '../../testing/motion';
 import { AthPageHeaderComponent } from './page-header.component';
 
 @Component({
@@ -92,6 +93,20 @@ describe('AthPageHeaderComponent', () => {
     expect(root.querySelector('.ath-page-header__skeleton--title')).not.toBeNull();
     expect(root.querySelector('.ath-page-header__skeleton--meta')).not.toBeNull();
     expect(root.querySelector('header')?.getAttribute('aria-busy')).toBe('true');
+  });
+
+  // Perf plan P8: as ath-skeleton, the bars show only from 150 ms on.
+  it('shows the skeleton bars only from 150 ms on, then pulses', () => {
+    const f = TestBed.createComponent(AthPageHeaderComponent);
+    f.componentRef.setInput('title', '');
+    f.componentRef.setInput('loading', true);
+    f.detectChanges();
+    const bar = (f.nativeElement as HTMLElement).querySelector(
+      '.ath-page-header__skeleton--title'
+    )!;
+    expect(opacityAt(bar, 100)).toBe(0);
+    expect(opacityAt(bar, 272)).toBeCloseTo(0.45, 1);
+    expect(opacityAt(bar, 270 + 800)).toBeCloseTo(0.85, 2);
   });
 });
 

@@ -1,12 +1,19 @@
 // ===========================================
 // ATH-SKELETON STYLES
 // ===========================================
-// One look for every loading placeholder: a --bg-2 fill that pulses.
+// One look for every loading placeholder: a --bg-2 fill that pulses, shown
+// only from 150 ms on (mixins.skeleton-appear).
+
+@use '../../styles/mixins' as m;
+
+@include m.skeleton-keyframes;
 
 :host {
   display: block;
   background: var(--bg-2);
   border-radius: var(--r-xs);
+
+  @include m.skeleton-appear;
 }
 
 :host([data-variant='line']) {
@@ -39,22 +46,5 @@
 }
 
 :host(.ath-skeleton--animated) {
-  animation: ath-skeleton-pulse 1.6s ease-in-out infinite;
-}
-
-@keyframes ath-skeleton-pulse {
-  0%,
-  100% {
-    opacity: 0.45;
-  }
-  50% {
-    opacity: 0.85;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  :host(.ath-skeleton--animated) {
-    animation: none;
-    opacity: 0.65;
-  }
+  @include m.skeleton-appear($pulse: true);
 }

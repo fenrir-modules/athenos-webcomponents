@@ -5,6 +5,10 @@
 // than the compact phone head below adds.
 // ===========================================
 
+@use '../../styles/mixins' as m;
+
+@include m.skeleton-keyframes;
+
 .ath-page-header {
   display: flex;
   align-items: flex-start;
@@ -74,14 +78,16 @@
     display: none;
   }
 
-  // Loading: bars where the title and the meta will be, at their heights.
+  // Loading: bars where the title and the meta will be, at their heights,
+  // shown only from 150 ms on (mixins.skeleton-appear).
   &__skeleton {
     display: inline-block;
     height: 0.8em;
     border-radius: var(--r-xs);
     background: var(--bg-2);
     vertical-align: middle;
-    animation: ath-page-header-pulse 1.6s ease-in-out infinite;
+
+    @include m.skeleton-appear($pulse: true);
 
     &--title {
       width: min(16em, 60%);
@@ -205,22 +211,5 @@
     :is(.ath-page-header__sub, .ath-page-header__description) {
       grid-column: 1 / -1;
     }
-  }
-}
-
-@keyframes ath-page-header-pulse {
-  0%,
-  100% {
-    opacity: 0.45;
-  }
-  50% {
-    opacity: 0.85;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .ath-page-header__skeleton {
-    animation: none;
-    opacity: 0.65;
   }
 }

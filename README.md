@@ -211,7 +211,7 @@ The Athenos AI mark ("Perch"): a solid rounded A — Athenos' A and a perched li
 
 ### `ath-skeleton`, `ath-skeleton-list`
 
-`<ath-skeleton variant="line|row|card|text|circular|rectangular" [width] [height] [animated] />`: `line` is one text line (0.8em bar in a 1.5em box), `row` is `--row-h`, `card` 64px. `<ath-skeleton-list variant="row|card|card-grid" [count]>` replaces the app's `skeleton-list` (same API) and announces `ATH_LABELS.loading` once. Both pulse and stand still under `prefers-reduced-motion`.
+`<ath-skeleton variant="line|row|card|text|circular|rectangular" [width] [height] [animated] />`: `line` is one text line (0.8em bar in a 1.5em box), `row` is `--row-h`, `card` 64px. `<ath-skeleton-list variant="row|card|card-grid" [count]>` replaces the app's `skeleton-list` (same API) and announces `ATH_LABELS.loading` once. Both show nothing for their first 150 ms and then fade in over 120 ms (the list's whole frame, the page head's loading bars too): a load that is quicker never flashes grey, and the room stays reserved all along. Then they pulse; under `prefers-reduced-motion` they stand still and still wait the 150 ms. Placeholders of an app's own take the same timing from `mixins.skeleton-appear` and `mixins.skeleton-keyframes`.
 
 ### `ath-alert`
 
