@@ -167,6 +167,65 @@
   animation: skeleton-shimmer 1.5s ease-in-out infinite;
 }
 
+// Loading placeholders (ath-skeleton, ath-skeleton-list, the page head's
+// bars) show nothing for their first 150 ms, then fade in over 120 ms (perf
+// plan P8, web-render-7): a load that is quicker never flashes grey, and the
+// room stays reserved all along (opacity only, no JavaScript). A placeholder
+// that pulses starts its pulse where the fade ends. Both animate opacity, so
+// they run one after the other: the fade fills `backwards` only (a held end
+// value would cover the pulse) and the pulse waits for the fade. Reduced
+// motion: no fade and no pulse (a still 65 %), and still nothing before the
+// 150 ms. The keyframes come from `skeleton-keyframes`, once at the top of
+// the stylesheet: component styles scope their own keyframe names.
+$skeleton-delay: 150ms;
+$skeleton-fade: 120ms;
+
+@mixin skeleton-appear($pulse: false) {
+  @if $pulse {
+    animation:
+      ath-skeleton-in-pulse $skeleton-fade ease-out $skeleton-delay backwards,
+      ath-skeleton-pulse 1.6s ease-in-out ($skeleton-delay + $skeleton-fade) infinite;
+  } @else {
+    animation: ath-skeleton-in $skeleton-fade ease-out $skeleton-delay backwards;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: ath-skeleton-in 0s $skeleton-delay backwards;
+
+    @if $pulse {
+      opacity: 0.65;
+    }
+  }
+}
+
+@mixin skeleton-keyframes {
+  @keyframes ath-skeleton-in {
+    from {
+      opacity: 0;
+    }
+  }
+
+  // Into the pulse's first value.
+  @keyframes ath-skeleton-in-pulse {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 0.45;
+    }
+  }
+
+  @keyframes ath-skeleton-pulse {
+    0%,
+    100% {
+      opacity: 0.45;
+    }
+    50% {
+      opacity: 0.85;
+    }
+  }
+}
+
 // -------------------------------------------
 // Responsive Mixins
 // -------------------------------------------

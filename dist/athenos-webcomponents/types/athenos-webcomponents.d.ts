@@ -4481,8 +4481,9 @@ export type SkeletonVariant = 'line' | 'row' | 'card' | 'text' | 'circular' | 'r
  * Athenos Skeleton
  *
  * A loading placeholder shaped like the content it stands in for, so the
- * page does not jump when the data arrives. Pulses gently; still under
- * `prefers-reduced-motion`.
+ * page does not jump when the data arrives. Shows only from 150 ms on (a
+ * quicker load never flashes grey; the room is kept all along), then pulses
+ * gently; still under `prefers-reduced-motion`.
  *
  * @example
  * <ath-skeleton variant="line" width="60%" />
@@ -4526,7 +4527,8 @@ export type SkeletonListVariant = 'row' | 'card' | 'card-grid';
 /**
  * A list's or grid's loading state: `count` placeholders the size of real
  * rows (`--row-h`), cards (64px) or grid cards (168px), in a panel-like
- * frame. Announced once as "Loading" to assistive tech.
+ * frame that shows only from 150 ms on, as `ath-skeleton`. Announced once
+ * as "Loading" to assistive tech.
  *
  * @example
  * <ath-skeleton-list variant="row" [count]="8" />

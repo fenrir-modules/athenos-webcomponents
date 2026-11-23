@@ -364,7 +364,8 @@
   // motion — Motion.
   --t-fast: 100ms ease;
   --t-base: 150ms ease;
-  --t-slow: 250ms ease;
+  --t-slow: 250ms ease; // Rare, large surfaces only (a sidebar's width, a progress bar); a dialog or sheet opens with --t-open.
+  --t-open: 120ms ease-out; // Opening a dialog, a sheet and their scrims, and a shell's band dimmed in step with them: short, they play on the most frequent loop (list, ticket, back, composer).
 
   // ===== z-index
   // z-index — The one z-index scale. Every stacking value in the lib and the app is one of these (or a calc() on one); no raw numbers, no fallbacks.

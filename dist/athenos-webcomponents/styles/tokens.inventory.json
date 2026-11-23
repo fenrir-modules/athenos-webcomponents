@@ -1261,6 +1261,11 @@
       "type": "transition"
     },
     {
+      "name": "--t-open",
+      "path": "motion.t-open",
+      "type": "transition"
+    },
+    {
       "name": "--z-base",
       "path": "z-index.z-base",
       "type": "number"
