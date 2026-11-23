@@ -252,6 +252,7 @@
     "--t-fast": "100ms ease",
     "--t-base": "150ms ease",
     "--t-slow": "250ms ease",
+    "--t-open": "120ms ease-out",
     "--z-base": "0",
     "--z-raised": "1",
     "--z-dropdown": "1000",

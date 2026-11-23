@@ -38,8 +38,9 @@
   // 22% black in light (the scrim is 40%), deeper in dark.
   box-shadow: var(--sheet-shadow-x) 0 32px -20px color-mix(in srgb, var(--scrim) 55%, transparent);
   outline: none;
-  // Quick out of the gate, settling gently; under 250ms.
-  animation: ath-sheet-in 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  // Opens as a dialog does (--t-open, perf plan P8): it plays on the most
+  // frequent loop, list to ticket and back.
+  animation: ath-sheet-in var(--t-open);
 
   &:dir(rtl) {
     --sheet-shadow-x: 12px;
@@ -47,7 +48,7 @@
   }
 
   @media (prefers-reduced-motion: reduce) {
-    animation: ath-sheet-fade 120ms ease-out;
+    animation: ath-sheet-fade var(--t-open);
   }
 }
 

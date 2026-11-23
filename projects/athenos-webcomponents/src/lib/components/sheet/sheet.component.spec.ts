@@ -3,6 +3,7 @@ import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { AthPopoverComponent } from '../popover/popover.component';
 import { AthPopoverTriggerDirective } from '../popover/popover-trigger.directive';
 import { AthOverlayStack } from '../floating/overlay-stack';
+import { times } from '../../testing/motion';
 import { AthSheetComponent, type SheetAutoFocus } from './sheet.component';
 
 @Component({
@@ -82,7 +83,7 @@ describe('AthSheetComponent', () => {
     expect(el.getAttribute('aria-modal')).toBe('false');
     expect(el.getAttribute('aria-label')).toBe('ATL-12 Export invoices');
     expect(el.matches(':popover-open')).toBe(true);
-    // Layout, not the box: the slide-in animation moves the box for 220ms.
+    // Layout, not the box: the slide-in animation moves the box (--t-open).
     const cs = getComputedStyle(el);
     expect(cs.position).toBe('fixed');
     expect(cs.top).toBe('48px');
@@ -90,6 +91,14 @@ describe('AthSheetComponent', () => {
     expect(cs.bottom).toBe('0px');
     expect(cs.width).toBe(`${Math.min(560, document.documentElement.clientWidth)}px`);
     expect(TestBed.inject(AthOverlayStack).size).toBe(1);
+  });
+
+  // Perf plan P8 (E4): it opens as a dialog does.
+  it('slides in over 120 ms ease-out (--t-open)', () => {
+    const style = getComputedStyle(openSheet());
+    expect(style.animationName).toContain('ath-sheet-in');
+    expect(times(style.animationDuration)).toEqual([120]);
+    expect(style.animationTimingFunction).toBe('ease-out');
   });
 
   it('moves focus into the sheet on open and back to the opener on close', () => {

@@ -1031,7 +1031,12 @@
       "$value": "150ms ease"
     },
     "t-slow": {
-      "$value": "250ms ease"
+      "$value": "250ms ease",
+      "$description": "Rare, large surfaces only (a sidebar's width, a progress bar); a dialog or sheet opens with --t-open."
+    },
+    "t-open": {
+      "$value": "120ms ease-out",
+      "$description": "Opening a dialog, a sheet and their scrims, and a shell's band dimmed in step with them: short, they play on the most frequent loop (list, ticket, back, composer)."
     }
   },
   "z-index": {

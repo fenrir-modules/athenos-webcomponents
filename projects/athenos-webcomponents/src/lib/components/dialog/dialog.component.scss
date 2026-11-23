@@ -26,14 +26,16 @@
   border-radius: var(--r-lg);
   box-shadow: var(--shadow-3);
 
+  // Opening, the scrim with it: --t-open, short (it plays on the most
+  // frequent loop: list, ticket, back, composer; perf plan P8).
   &[open] {
     display: flex;
-    animation: ath-dialog-in var(--t-slow);
+    animation: ath-dialog-in var(--t-open);
   }
 
   &::backdrop {
     background: var(--scrim);
-    animation: ath-dialog-backdrop-in var(--t-slow);
+    animation: ath-dialog-backdrop-in var(--t-open);
   }
 
   &:focus {
@@ -99,9 +101,9 @@
   background: var(--scrim);
 
   // Its scrim fades in as a modal's ::backdrop does, so a shell that dims
-  // the uncovered band itself (with `--t-slow`) dims in step with it.
+  // the uncovered band itself (with `--t-open`) dims in step with it.
   &[open] {
-    animation: ath-dialog-backdrop-in var(--t-slow);
+    animation: ath-dialog-backdrop-in var(--t-open);
   }
 }
 

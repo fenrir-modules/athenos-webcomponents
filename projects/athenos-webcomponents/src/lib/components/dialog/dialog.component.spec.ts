@@ -3,6 +3,7 @@ import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { AthPopoverComponent } from '../popover/popover.component';
 import { AthPopoverTriggerDirective } from '../popover/popover-trigger.directive';
 import { parseColour, tokenColour } from '../../testing/colour';
+import { times } from '../../testing/motion';
 import { AthDialogComponent } from './dialog.component';
 
 @Component({
@@ -90,6 +91,18 @@ describe('AthDialogComponent', () => {
       'Fill in the fields'
     );
     expect(q('.ath-dialog__footer .save')).not.toBeNull();
+  });
+
+  // Perf plan P8 (E4): the open/close token, not --t-slow (250 ms).
+  it('opens in 120 ms ease-out (--t-open), its scrim with it', () => {
+    const el = openDialog();
+    expect(getComputedStyle(document.documentElement).getPropertyValue('--t-open').trim()).toBe(
+      '120ms ease-out'
+    );
+    for (const style of [getComputedStyle(el), getComputedStyle(el, '::backdrop')]) {
+      expect(times(style.animationDuration)).toEqual([120]);
+      expect(style.animationTimingFunction).toBe('ease-out');
+    }
   });
 
   it('focuses the first control of the body and returns focus on close', () => {
@@ -422,6 +435,14 @@ describe('AthDialogComponent uncover', () => {
     document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
     fixture.detectChanges();
     expect(fixture.componentInstance.closedCount).toBe(1);
+  });
+
+  it('fades its own scrim in as a modal does (--t-open), so a shell band dims in step', () => {
+    const el = root.querySelector('dialog') as HTMLDialogElement;
+    const style = getComputedStyle(el);
+    expect(style.animationName).toContain('ath-dialog-backdrop-in');
+    expect(times(style.animationDuration)).toEqual([120]);
+    expect(style.animationTimingFunction).toBe('ease-out');
   });
 
   it('a press on the scrim still closes it', () => {
