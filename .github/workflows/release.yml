@@ -147,4 +147,7 @@ jobs:
             gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --verify-tag --title "athenos-webcomponents $TAG" \
               --notes "npm pack of @athenos/webcomponents at $GITHUB_SHA. athenos-web pins this commit. Verify with: sha256sum -c SHA256SUMS" ||
             gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null
-          gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" --clobber release/*.tgz release/SHA256SUMS
+          # Without the clobber flag: a published asset is never replaced (a re-run
+          # of a published tag fails here instead of swapping the package; fenrir
+          # infra/release/tests/workflow-lint.sh refuses the flag).
+          gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" release/*.tgz release/SHA256SUMS
